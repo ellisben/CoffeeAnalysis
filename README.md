@@ -4,7 +4,7 @@ A Python project that visualises coffee import volumes for the top 10 importing 
 
 ![Coffee imports vs production chart](docs/coffee_chart.png)
 
-**Live page:** https://ellisben.github.io/coffee-analysis/
+**Live page:** https://ellisben.github.io/CoffeeAnalysis/
 
 ## How it works
 
